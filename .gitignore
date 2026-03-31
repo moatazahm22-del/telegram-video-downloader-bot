@@ -1,0 +1,32 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables
+.env
+
+# Database
+*.db
+database/*.db
+
+# Logs
+logs/
+*.log
+
+# Downloads and Temp files
+downloads/
+ytdlp_*
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Virtual environment
+venv/
+.venv/
+env/
+.env/
+build/
+dist/
+*.egg-info/
